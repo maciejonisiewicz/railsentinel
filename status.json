@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11 21:02",
- "runs": 63,
- "days": 30,
+ "updated": "2026-12-12 19:42",
+ "runs": 64,
+ "days": 31,
  "first": "2026-11-12",
- "last": "2026-12-11 21:02",
+ "last": "2026-12-12 19:42",
  "runs_per_day": {
   "2026-11-12": 4,
   "2026-11-13": 2,
@@ -34,44 +34,45 @@
   "2026-12-08": 1,
   "2026-12-09": 2,
   "2026-12-10": 1,
-  "2026-12-11": 1
+  "2026-12-11": 1,
+  "2026-12-12": 1
  },
  "river": {
   "1": {
-   "n": 22593,
-   "days": 29,
-   "mae_model": 0.0558,
-   "mae_persist": 0.0539,
-   "gain_pct": -3.5,
-   "events": 20,
-   "pod_system": 0.75,
-   "pod_persist": 0.75,
-   "far_system": 0.21052631578947367,
-   "far_persist": 0.16666666666666666
+   "n": 23368,
+   "days": 30,
+   "mae_model": 0.0562,
+   "mae_persist": 0.0543,
+   "gain_pct": -3.4,
+   "events": 21,
+   "pod_system": 0.7619047619047619,
+   "pod_persist": 0.7619047619047619,
+   "far_system": 0.23809523809523808,
+   "far_persist": 0.2
   },
   "2": {
-   "n": 21789,
-   "days": 28,
-   "mae_model": 0.0732,
-   "mae_persist": 0.0736,
-   "gain_pct": 0.6,
-   "events": 20,
-   "pod_system": 0.65,
-   "pod_persist": 0.65,
-   "far_system": 0.23529411764705882,
-   "far_persist": 0.23529411764705882
+   "n": 22560,
+   "days": 29,
+   "mae_model": 0.0737,
+   "mae_persist": 0.0744,
+   "gain_pct": 0.9,
+   "events": 21,
+   "pod_system": 0.6666666666666666,
+   "pod_persist": 0.6666666666666666,
+   "far_system": 0.2222222222222222,
+   "far_persist": 0.2222222222222222
   },
   "3": {
-   "n": 20998,
-   "days": 27,
-   "mae_model": 0.0852,
-   "mae_persist": 0.0874,
-   "gain_pct": 2.5,
-   "events": 20,
-   "pod_system": 0.6,
-   "pod_persist": 0.6,
-   "far_system": 0.2,
-   "far_persist": 0.2
+   "n": 21765,
+   "days": 28,
+   "mae_model": 0.0857,
+   "mae_persist": 0.0882,
+   "gain_pct": 2.8,
+   "events": 21,
+   "pod_system": 0.6190476190476191,
+   "pod_persist": 0.6190476190476191,
+   "far_system": 0.1875,
+   "far_persist": 0.1875
   }
  },
  "daily": [
@@ -584,10 +585,27 @@
    "snow_max": 9.4,
    "gauges": 779,
    "cells_ok": 562
+  },
+  {
+   "date": "2026-12-12",
+   "generated": "2026-12-12 19:42",
+   "alarm": 4,
+   "warn": 10,
+   "km_alarm": 15.3,
+   "imgw_powiats": 163,
+   "imgw_segments": 2092,
+   "rs_in": 10,
+   "rs_out": 4,
+   "p1_max": 30.1,
+   "gust_max": 100.4,
+   "tmin_min": -10.3,
+   "snow_max": 8.1,
+   "gauges": 775,
+   "cells_ok": 562
   }
  ],
  "imgw_overlap": {
-  "rs_in": 1322,
-  "rs_out": 452
+  "rs_in": 1332,
+  "rs_out": 456
  }
 }
