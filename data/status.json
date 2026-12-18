@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17 21:17",
- "runs": 71,
- "days": 35,
+ "updated": "2026-12-18 10:32",
+ "runs": 72,
+ "days": 36,
  "first": "2026-11-12",
- "last": "2026-12-17 21:17",
+ "last": "2026-12-18 10:32",
  "runs_per_day": {
   "2026-11-12": 4,
   "2026-11-13": 2,
@@ -39,32 +39,33 @@
   "2026-12-13": 1,
   "2026-12-14": 1,
   "2026-12-16": 2,
-  "2026-12-17": 3
+  "2026-12-17": 3,
+  "2026-12-18": 1
  },
  "river": {
   "1": {
-   "n": 25673,
-   "days": 33,
-   "mae_model": 0.0563,
-   "mae_persist": 0.0541,
-   "gain_pct": -4.1,
-   "events": 24,
-   "pod_system": 0.7916666666666666,
-   "pod_persist": 0.7916666666666666,
-   "far_system": 0.20833333333333334,
-   "far_persist": 0.17391304347826086
+   "n": 26450,
+   "days": 34,
+   "mae_model": 0.0566,
+   "mae_persist": 0.0547,
+   "gain_pct": -3.5,
+   "events": 25,
+   "pod_system": 0.8,
+   "pod_persist": 0.8,
+   "far_system": 0.2,
+   "far_persist": 0.16666666666666666
   },
   "2": {
-   "n": 24858,
-   "days": 32,
-   "mae_model": 0.074,
-   "mae_persist": 0.0735,
+   "n": 25629,
+   "days": 33,
+   "mae_model": 0.0747,
+   "mae_persist": 0.0742,
    "gain_pct": -0.7,
-   "events": 24,
-   "pod_system": 0.7083333333333334,
-   "pod_persist": 0.7083333333333334,
-   "far_system": 0.22727272727272727,
-   "far_persist": 0.22727272727272727
+   "events": 25,
+   "pod_system": 0.72,
+   "pod_persist": 0.72,
+   "far_system": 0.21739130434782608,
+   "far_persist": 0.21739130434782608
   },
   "3": {
    "n": 24822,
@@ -674,10 +675,27 @@
    "snow_max": 0.0,
    "gauges": 778,
    "cells_ok": 562
+  },
+  {
+   "date": "2026-12-18",
+   "generated": "2026-12-18 10:32",
+   "alarm": 39,
+   "warn": 3,
+   "km_alarm": 231.6,
+   "imgw_powiats": 23,
+   "imgw_segments": 348,
+   "rs_in": 16,
+   "rs_out": 26,
+   "p1_max": 4.0,
+   "gust_max": 111.6,
+   "tmin_min": -4.0,
+   "snow_max": 0.7,
+   "gauges": 782,
+   "cells_ok": 562
   }
  ],
  "imgw_overlap": {
-  "rs_in": 1341,
-  "rs_out": 487
+  "rs_in": 1357,
+  "rs_out": 513
  }
 }
