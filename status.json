@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20 20:56",
- "runs": 76,
- "days": 38,
+ "updated": "2026-12-21 11:29",
+ "runs": 77,
+ "days": 39,
  "first": "2026-11-12",
- "last": "2026-12-20 20:56",
+ "last": "2026-12-21 11:29",
  "runs_per_day": {
   "2026-11-12": 4,
   "2026-11-13": 2,
@@ -42,44 +42,45 @@
   "2026-12-17": 3,
   "2026-12-18": 1,
   "2026-12-19": 2,
-  "2026-12-20": 2
+  "2026-12-20": 2,
+  "2026-12-21": 1
  },
  "river": {
   "1": {
-   "n": 28004,
-   "days": 36,
+   "n": 28778,
+   "days": 37,
    "mae_model": 0.0569,
-   "mae_persist": 0.0547,
-   "gain_pct": -3.9,
-   "events": 27,
-   "pod_system": 0.8148148148148148,
-   "pod_persist": 0.8148148148148148,
-   "far_system": 0.18518518518518517,
-   "far_persist": 0.15384615384615385
+   "mae_persist": 0.0545,
+   "gain_pct": -4.3,
+   "events": 28,
+   "pod_system": 0.8214285714285714,
+   "pod_persist": 0.8214285714285714,
+   "far_system": 0.17857142857142858,
+   "far_persist": 0.14814814814814814
   },
   "2": {
-   "n": 27178,
-   "days": 35,
-   "mae_model": 0.0766,
+   "n": 27953,
+   "days": 36,
+   "mae_model": 0.0769,
    "mae_persist": 0.0759,
-   "gain_pct": -0.9,
-   "events": 27,
-   "pod_system": 0.7407407407407407,
-   "pod_persist": 0.7407407407407407,
-   "far_system": 0.2,
-   "far_persist": 0.2
+   "gain_pct": -1.3,
+   "events": 28,
+   "pod_system": 0.75,
+   "pod_persist": 0.75,
+   "far_system": 0.19230769230769232,
+   "far_persist": 0.19230769230769232
   },
   "3": {
-   "n": 26361,
-   "days": 34,
-   "mae_model": 0.0893,
-   "mae_persist": 0.0901,
-   "gain_pct": 0.9,
-   "events": 27,
-   "pod_system": 0.7037037037037037,
-   "pod_persist": 0.7037037037037037,
-   "far_system": 0.20833333333333334,
-   "far_persist": 0.17391304347826086
+   "n": 27138,
+   "days": 35,
+   "mae_model": 0.0905,
+   "mae_persist": 0.0907,
+   "gain_pct": 0.2,
+   "events": 28,
+   "pod_system": 0.7142857142857143,
+   "pod_persist": 0.7142857142857143,
+   "far_system": 0.2,
+   "far_persist": 0.16666666666666666
   }
  },
  "daily": [
@@ -727,6 +728,23 @@
    "tmin_min": -3.1,
    "snow_max": 0.0,
    "gauges": 776,
+   "cells_ok": 562
+  },
+  {
+   "date": "2026-12-21",
+   "generated": "2026-12-21 11:29",
+   "alarm": 10,
+   "warn": 0,
+   "km_alarm": 62.1,
+   "imgw_powiats": null,
+   "imgw_segments": null,
+   "rs_in": null,
+   "rs_out": null,
+   "p1_max": 22.3,
+   "gust_max": 101.5,
+   "tmin_min": -1.0,
+   "snow_max": 0.0,
+   "gauges": 778,
    "cells_ok": 562
   }
  ],
